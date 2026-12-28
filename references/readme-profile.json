@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 231｜Neo-Naïve Hand Drawing: keeps only the few shapes and relationships that recall a photo and redraws them as a small contemporary neo-naïve illustration — loose, slightly wobbly coloured outlines of uneven weight, casual marker and coloured-pencil strokes, rounded irregular organic shapes and slightly clumsy proportions in a simple flat 2D structure with almost no shading — on warm cream paper with visible paper grain, pencil texture and marker layering, in warm matte colours drawn from the photo (soft red, apricot, butter yellow, leaf green, dusty pink, a little cobalt), lots of empty space and one loose, thin handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-231 or asks for neo-naïve, wobbly-line marker and coloured-pencil drawing from a photo.",
-  "short_description": "新稚拙手绘：把照片收成一小块摇晃彩色描边、马克笔加彩铅的新稚拙手绘",
+  "short_description": "歪斜英文短句·彩铅平涂·文具小垫板：把照片收成一小块摇晃彩色描边、马克笔加彩铅的新稚拙手绘",
   "zh-CN": {
-    "name": "新稚拙手绘",
+    "name": "歪斜英文短句·彩铅平涂·文具小垫板",
+    "old_name": "新稚拙手绘",
+    "open": "照着照片画，颜料却偏不涂满。背景空成奶油纸，边上还歪着几行英文。",
+    "points": [
+      {
+        "title": "不涂黑的摩天楼",
+        "text": "仰拍摩天楼那张，黑压压的大楼改用蓝线勾框，墙面大多留着纸底。黑色不涂满，挤成一团的楼就分开了，窗里那点暖黄也亮了出来。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "变小了的跨海大桥",
+        "text": "绿色跨海大桥那张，水面本没有船，桥下添了只白帆小船。车流缩成一红一蓝两辆，和船都画得偏大。车船一放大，大桥被衬小了一圈，看着像玩具模型。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "描边别用黑笔，换成带颜色的线：绿桥用绿线，黑楼改用深蓝。线和色块是一家，画面就轻了，不像填色本里那圈硬黑框。画一盘松饼也行，拿焦糖色勾边就好。",
+    "trick_prompt": "2D新稚拙手绘，用微微摇晃的彩色描边勾勒主体，彩铅平涂、着色不匀并轻微越线；背景留大片奶油纸白，配歪斜手写短句。",
+    "when": "背景杂或底色重的照片都合适，早餐、小狗、人像和高楼都能画。",
     "tagline": "把照片收成一小块松动的彩色手绘：摇晃描边、马克笔和彩铅，四周大量留白。",
     "look": "只留下少数能唤起照片记忆的形状和关系，重画成一小块当代新稚拙风手绘：彩色描边松动、微微摇晃、粗细不均，马克笔和彩铅的笔触很随性，形状圆润不规则，比例略显笨拙，几乎不画体积和光影，是简单的平面 2D。看得见纸纹、彩铅颗粒、马克笔叠色，边缘有越线和停顿。颜色从照片里选最有情绪的几种，暖而哑光，如柔红、杏橙、奶油黄、草木绿、灰粉，偶尔一点钴蓝。底是温暖的奶油白，主体小，四周空气很多，配一句纤细、略摇晃的手写短句。",
     "traits": [
