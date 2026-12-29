@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 231｜Neo-Naïve Hand Drawing: keeps only the few shapes and relationships that recall a photo and redraws them as a small contemporary neo-naïve illustration — loose, slightly wobbly coloured outlines of uneven weight, casual marker and coloured-pencil strokes, rounded irregular organic shapes and slightly clumsy proportions in a simple flat 2D structure with almost no shading — on warm cream paper with visible paper grain, pencil texture and marker layering, in warm matte colours drawn from the photo (soft red, apricot, butter yellow, leaf green, dusty pink, a little cobalt), lots of empty space and one loose, thin handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-231 or asks for neo-naïve, wobbly-line marker and coloured-pencil drawing from a photo.",
+  "skill_description": "XXD Panel 231｜Crooked English Phrase · Flat Coloured Pencil · Small Desk Mat: keeps only the few shapes and relationships that recall a photo and redraws them as a small contemporary neo-naïve illustration — loose, slightly wobbly coloured outlines of uneven weight, casual marker and coloured-pencil strokes, rounded irregular organic shapes and slightly clumsy proportions in a simple flat 2D structure with almost no shading — on warm cream paper with visible paper grain, pencil texture and marker layering, in warm matte colours drawn from the photo (soft red, apricot, butter yellow, leaf green, dusty pink, a little cobalt), lots of empty space and one loose, thin handwritten line. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-231 or asks for neo-naïve, wobbly-line marker and coloured-pencil drawing from a photo. Formerly Neo-Naïve Hand Drawing.",
   "short_description": "歪斜英文短句·彩铅平涂·文具小垫板：把照片收成一小块摇晃彩色描边、马克笔加彩铅的新稚拙手绘",
   "zh-CN": {
     "name": "歪斜英文短句·彩铅平涂·文具小垫板",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Neo-Naïve Hand Drawing",
+    "name": "Crooked English Phrase · Flat Coloured Pencil · Small Desk Mat",
+    "old_name": "Neo-Naïve Hand Drawing",
+    "open": "When you draw from a photo, the colour doesn't have to fill everything. Leave the background as cream-coloured paper, with a few crooked lines of English near the edge.",
+    "points": [
+      {
+        "title": "Skyscrapers without the black",
+        "text": "In the image of skyscrapers seen from below, the dark buildings are outlined in blue, with most of their walls left as paper. Leaving the black unfilled separates the crowded towers, and brings out the little patches of warm yellow in their windows.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "A bridge made small",
+        "text": "In the image of the green bridge across the water, there was no boat on the water to begin with; a little white-sailed boat has been added. The traffic is reduced to one red car and one blue car, and the cars and boat are drawn slightly oversized. The enlarged vehicles make the bridge seem smaller by comparison, like a toy model.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Skip the black outline and use a coloured line instead: green for a green bridge, deep blue for a black building. When the line belongs with the fill, the picture feels lighter, without the hard black outline you get in a colouring book. A plate of pancakes would work too; just outline it in caramel.",
+    "trick_prompt": "2D naïve hand-drawn illustration, outline the subject with slightly wobbly coloured lines, flat coloured-pencil fill, uneven colouring with slight overspill; leave a large area of creamy paper white in the background, with a crooked handwritten phrase.",
+    "when": "This works well with photos that have a busy background or a heavy base colour. Breakfast, dogs, portraits and skyscrapers all work.",
     "tagline": "Turns a photo into a small, loose colour drawing: wobbly outlines, marker and pencil, lots of space.",
     "look": "Only the few shapes and relationships that bring back the photo are kept and redrawn as a small contemporary neo-naïve illustration: loose, slightly wobbly coloured outlines of uneven thickness, casual marker and coloured-pencil strokes, rounded irregular shapes and slightly clumsy proportions, almost no volume or shading, all kept simple and flat. You can see paper texture, pencil grain and layered marker, with lines that stray outside the edges and pause. Colours are the most emotional ones from the photo, warm and matte, such as soft red, apricot, butter yellow, leaf green and dusty pink, with an occasional touch of cobalt. The ground is warm cream, the subject is small with lots of air around it, and one thin, slightly wavering handwritten line is added.",
     "traits": [
@@ -65,15 +82,32 @@
     ]
   },
   "ja": {
-    "name": "ネオ・ナイーブ手描き",
-    "tagline": "写真を、揺れる色線、マーカー、色鉛筆で描いた小さくゆるい手描きにし、余白をたっぷり取ります。",
+    "name": "斜めの英語短文・色鉛筆の平塗り・文具の小さな下敷き",
+    "old_name": "ネオ・ナイーブ手描き",
+    "open": "写真をもとに描いても、色はあえて塗りつぶしません。背景にはクリーム色の紙を広く残して、端には、傾いた英語を数行添えます。",
+    "points": [
+      {
+        "title": "黒く塗らない高層ビル",
+        "text": "高層ビルを見上げた絵では、黒っぽいビルの輪郭を濃い青の線で描き、壁面の大半は紙の色のまま残しています。黒を塗りつぶさないので、ひとかたまりに見えたビルが分かれ、窓の暖かな黄色も引き立ちます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "小さく見える海をまたぐ大橋",
+        "text": "緑色の大橋の絵では、もとの水面に船がなかったので、白い帆の小舟を加えています。車は赤と青の2台に減らし、船とともに大きめに描きました。車と船を大きくすると、大橋が小さく見えて、おもちゃの模型のようです。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "輪郭を黒いペンで描かず、色のある線に替えます。緑の橋は緑の線で、黒いビルは濃い青で描きます。線と色面の色をそろえると画面が軽くなり、塗り絵のような硬い黒い縁取りになりません。パンケーキを描くなら、キャラメル色で輪郭を描くのもよさそうです。",
+    "trick_prompt": "2Dの新しい素朴な手描き。少し揺れる色付きの輪郭線で主役を描く。色鉛筆で平塗りし、むらのある着色と線から少しはみ出す塗り。背景にはクリーム色の紙の白を広く残し、傾いた手書きの短い文を添える。",
+    "when": "背景がごちゃついている写真や、地色が濃い写真に向いています。朝食、子犬、人物、高層ビルも描けます。",
+    "tagline": "写真を、小さくまとまったゆるい色合いの手描きの絵にします。揺れる輪郭線、マーカーと色鉛筆を使い、四方にたっぷり余白を残します。",
     "look": "写真の記憶を呼び起こす少しの形と関係だけを残し、小さな現代のネオ・ナイーブ風手描きに描き直します。色の輪郭線はゆるく、少し揺れ、太さはふぞろいで、マーカーと色鉛筆の筆致は気ままです。形は丸く不規則で、比率は少しぎこちなく、立体感や陰影はほとんどないシンプルな平面です。紙の目、色鉛筆の粒子、マーカーの重ね塗りが見え、線のはみ出しや止まりもあります。色は写真でいちばん気持ちのこもった数色を取り、暖かくマットな柔らかい赤、アプリコット、バターイエロー、草色、くすんだピンクに、ときどきコバルトブルーを少し。地は暖かなクリーム色で、主役は小さく、まわりに空気がたっぷりあり、細く少し揺れる手書きの一言が添えられます。",
     "traits": [
-      "ネオ・ナイーブ",
+      "新しい素朴なタッチ",
       "ゆるい色の輪郭線",
       "マーカーと色鉛筆",
-      "小さな主役",
-      "クリーム色の紙",
+      "小さく描いた主役",
+      "生成り色の紙",
       "たっぷりの余白"
     ],
     "good": [
@@ -88,14 +122,31 @@
     ]
   },
   "ko": {
-    "name": "네오 나이브 손그림",
-    "tagline": "사진을 흔들리는 색선, 마커, 색연필로 그린 작고 느슨한 손그림으로 담고 여백을 넉넉히 둡니다.",
+    "name": "비스듬한 영어 문구 · 색연필 평면 채색 · 작은 데스크 매트",
+    "old_name": "네오 나이브 손그림",
+    "open": "원본 사진을 따라 그리되, 색은 끝까지 채우지 않아요. 배경은 크림빛 종이처럼 비워 두고, 가장자리에는 비스듬한 영어 문구를 몇 줄 얹어요.",
+    "points": [
+      {
+        "title": "검정으로 채우지 않은 마천루",
+        "text": "마천루를 올려다본 그림에서는 검게 짙은 건물의 윤곽을 파란 선으로 그리고, 벽면은 대부분 종이 바탕 그대로 남겨 둬요. 검정을 가득 채우지 않으니 빽빽하게 뭉쳐 보이던 건물들이 나뉘고, 창문에서 새어 나오는 따뜻한 노란빛도 살아나요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "작아 보이는 바다 위 다리",
+        "text": "초록색 해상 대교 그림에는 원래 물 위에 없던 하얀 돛단배 한 척을 다리 아래에 더했어요. 차들은 빨간색 한 대, 파란색 한 대로 줄이고, 배와 함께 조금 크게 그렸어요. 차와 배를 키워 그리니 다리가 한층 작아 보여 장난감 모형 같아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "윤곽선을 검은 펜으로 그리지 말고 색이 있는 선으로 바꿔요. 초록 다리는 초록 선으로, 검은 건물은 짙은 파란색으로 그려요. 선과 색면이 한데 어우러지면 그림이 가벼워지고, 색칠 공부책의 딱딱한 검은 테두리처럼 보이지 않아요. 팬케이크 한 접시를 그려도 괜찮아요. 캐러멜색으로 가장자리를 그으면 돼요.",
+    "trick_prompt": "2D 뉴 나이브풍 손그림, 살짝 흔들리는 색 윤곽선으로 주인공을 표현, 색연필 평면 채색, 고르지 않은 색칠과 선을 살짝 넘는 채색, 배경은 크림색 종이 여백을 넓게 남기고 비스듬한 손글씨 짧은 문구 추가",
+    "when": "배경이 복잡하거나 바탕색이 짙은 원본 사진에 잘 어울려요. 아침 식사, 강아지, 인물, 고층 건물도 그릴 수 있어요.",
+    "tagline": "사진을 작고 느슨한 컬러 손그림으로 담아요. 흔들리는 색 윤곽선과 마커, 색연필을 쓰고 주변은 넉넉히 비워 둬요.",
     "look": "사진의 기억을 떠올리게 하는 몇 가지 형태와 관계만 남겨 작은 현대 네오 나이브풍 손그림으로 다시 그립니다. 색 윤곽선은 느슨하고 살짝 흔들리며 굵기가 고르지 않고, 마커와 색연필 붓질은 자유롭습니다. 형태는 둥글고 불규칙하며 비례는 조금 어설프고, 입체감과 명암은 거의 없는 단순한 평면입니다. 종이결, 색연필 입자, 마커 겹칠이 보이고 선이 삐져나가거나 멈춘 자국도 있습니다. 색은 사진에서 감정이 가장 많이 담긴 몇 가지를 골라 따뜻하고 무광인 부드러운 빨강, 살구색, 버터 노랑, 풀색, 탁한 분홍으로 쓰고, 가끔 코발트를 조금 더합니다. 바탕은 따뜻한 크림색이고 주인공은 작으며 주변에 공기가 많고, 가늘고 살짝 흔들리는 손글씨 한 줄이 들어갑니다.",
     "traits": [
-      "네오 나이브",
+      "새로운 나이브 스타일",
       "느슨한 색 윤곽선",
       "마커와 색연필",
-      "작은 주인공",
+      "작게 그린 주인공",
       "크림색 종이",
       "넉넉한 여백"
     ],
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "رسم يدوي بروح السذاجة الجديدة",
-    "tagline": "يحوّل الصورة إلى رسم ملوّن صغير حرّ بخطوط مرتعشة وقلم تحديد وأقلام ملونة، مع فراغ واسع.",
+    "name": "عبارة إنجليزية معوجّة · تلوين مسطّح بأقلام خشبية · لوح مكتب صغير",
+    "old_name": "رسم يدوي بروح السذاجة الجديدة",
+    "open": "يُرسم المشهد من الصورة، لكن اللون لا يملأ المساحات كلها. تظل الخلفية بلون الورق الكريمي، وعلى طرفها بضعة أسطر إنجليزية مائلة.",
+    "points": [
+      {
+        "title": "ناطحات سحاب بلا سواد",
+        "text": "في صورة ناطحات السحاب الملتقطة من الأسفل، تُحدَّد المباني الداكنة بخطوط زرقاء، وتبقى معظم الجدران بلون الورق. حين لا يُملأ الأسود كله، تنفصل المباني المتزاحمة، وتبرز اللمسات الصفراء الدافئة في النوافذ أكثر.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "جسر بحري يبدو أصغر",
+        "text": "في صورة الجسر البحري الأخضر، لم يكن على الماء أي قارب، لكن أُضيف تحته قارب صغير بشراع أبيض. اختُزلت حركة السيارات إلى سيارتين، واحدة حمراء وأخرى زرقاء، ورُسمت السيارات والقارب بحجم مبالغ فيه. وحين تكبر السيارات والقارب، يبدو الجسر أصغر حولها، كأنه نموذج لعبة.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "لا تستخدم قلماً أسود لتحديد الحواف؛ اختر لوناً يوافق العنصر: خط أخضر للجسر الأخضر، وأزرق داكن للمباني السوداء. حين تتوافق الخطوط مع مساحات اللون، يخف المشهد ولا يعود يشبه إطار التلوين الأسود القاسي في كتب التلوين. ويمكن رسم طبق من البان كيك أيضاً، مع تحديده بلون الكراميل.",
+    "trick_prompt": "رسم يدوي ثنائي الأبعاد بأسلوب طفولي حديث، تحديد العناصر بخطوط ملوّنة متموجة قليلاً، تلوين مسطح بأقلام تلوين خشبية مع توزيع غير متساوٍ وتجاوز طفيف للخطوط؛ خلفية واسعة بلون ورق كريمي، ومعها عبارة قصيرة مكتوبة بخط اليد على نحو مائل.",
+    "when": "يناسب الصور ذات الخلفية المزدحمة أو اللون الأساسي الداكن؛ ويمكن رسم فطور أو كلب أو شخص أو ناطحات سحاب.",
+    "tagline": "يحوّل الصورة إلى رسم يدوي صغير بألوان متحرّرة: خطوط خارجية متمايلة، وأقلام ماركر وأقلام تلوين خشبية، وفراغ واسع.",
     "look": "لا يبقى إلا القليل من الأشكال والعلاقات التي تستحضر الصورة، ويُعاد رسمها منمنمة معاصرة بروح السذاجة الجديدة: حدود ملونة حرّة مرتعشة قليلاً متفاوتة السماكة، وضربات عفوية بقلم التحديد والأقلام الملونة، وأشكال عضوية مستديرة غير منتظمة ونِسب فيها شيء من الخرق، بلا حجم أو تظليل تقريباً، في بنية مسطّحة بسيطة. يظهر ملمس الورق وحبيبات القلم الملون وطبقات قلم التحديد، مع خطوط تتجاوز الحدود أو تتوقف. الألوان هي أكثر ألوان الصورة عاطفة، دافئة غير لامعة، مثل الأحمر الناعم والمشمشي والأصفر الزبدي والأخضر العشبي والوردي الرمادي، مع لمسة كوبالتية أحياناً. الخلفية كريمية دافئة، والعنصر صغير حوله هواء كثير، ومعه سطر واحد رفيع بخط يد متمايل قليلاً.",
     "traits": [
-      "السذاجة الجديدة",
-      "حدود ملونة حرّة",
-      "قلم تحديد وأقلام ملونة",
-      "عنصر صغير",
-      "ورق كريمي",
-      "فراغ واسع"
+      "أسلوب طفولي حديث",
+      "خطوط خارجية ملوّنة ومتحرّرة",
+      "أقلام ماركر وأقلام تلوين خشبية",
+      "عنصر صغير الحجم",
+      "ورق بلون كريمي",
+      "مساحات واسعة بلون الورق الكريمي"
     ],
     "good": [
       "مشاهد صغيرة فيها طرافة يومية: طفل يأكل آيس كريم، نباتات على شرفة، قطة تتثاءب",

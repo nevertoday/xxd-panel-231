@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 231｜Neo-Naïve Hand Drawing
+# XXD Panel 231｜Crooked English Phrase · Flat Coloured Pencil · Small Desk Mat
 
 **Turns a photo into a small, loose colour drawing: wobbly outlines, marker and pencil, lots of space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+When you draw from a photo, the colour doesn't have to fill everything. Leave the background as cream-coloured paper, with a few crooked lines of English near the edge.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Skyscrapers without the black"><br><strong>Skyscrapers without the black</strong><br>In the image of skyscrapers seen from below, the dark buildings are outlined in blue, with most of their walls left as paper. Leaving the black unfilled separates the crowded towers, and brings out the little patches of warm yellow in their windows.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A bridge made small"><br><strong>A bridge made small</strong><br>In the image of the green bridge across the water, there was no boat on the water to begin with; a little white-sailed boat has been added. The traffic is reduced to one red car and one blue car, and the cars and boat are drawn slightly oversized. The enlarged vehicles make the bridge seem smaller by comparison, like a toy model.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Skip the black outline and use a coloured line instead: green for a green bridge, deep blue for a black building. When the line belongs with the fill, the picture feels lighter, without the hard black outline you get in a colouring book. A plate of pancakes would work too; just outline it in caramel.
+
+Copy this line:
+
+> 2D naïve hand-drawn illustration, outline the subject with slightly wobbly coloured lines, flat coloured-pencil fill, uneven colouring with slight overspill; leave a large area of creamy paper white in the background, with a crooked handwritten phrase.
+
+**When to use it:** This works well with photos that have a busy background or a heavy base colour. Breakfast, dogs, portraits and skyscrapers all work.
+
+**Formerly:** Neo-Naïve Hand Drawing<br>**Keywords:** Neo-naïve · Loose coloured outlines · Marker and coloured pencil · Small subject · Cream paper · Lots of white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 231 prompt.
 
-- **What it looks like:** Only the few shapes and relationships that bring back the photo are kept and redrawn as a small contemporary neo-naïve illustration: loose, slightly wobbly coloured outlines of uneven thickness, casual marker and coloured-pencil strokes, rounded irregular shapes and slightly clumsy proportions, almost no volume or shading, all kept simple and flat. You can see paper texture, pencil grain and layered marker, with lines that stray outside the edges and pause. Colours are the most emotional ones from the photo, warm and matte, such as soft red, apricot, butter yellow, leaf green and dusty pink, with an occasional touch of cobalt. The ground is warm cream, the subject is small with lots of air around it, and one thin, slightly wavering handwritten line is added.
-- **Keywords:** Neo-naïve · Loose coloured outlines · Marker and coloured pencil · Small subject · Cream paper · Lots of white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
